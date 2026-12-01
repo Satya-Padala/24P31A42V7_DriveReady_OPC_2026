@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+credentials.json
+*.pem
+*.key
+
+# Python virtual environment and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test and editor files
+.pytest_cache/
+.coverage
+.vscode/
+.idea/
+
+# Runtime data (keep the folder with .gitkeep)
+data/*.csv
+!data/.gitkeep
